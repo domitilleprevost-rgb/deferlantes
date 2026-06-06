@@ -1,0 +1,241 @@
+datetime,wind_speed_kt,wind_angle_deg,sail,staysail,mainsail,ballasts,bastaque,safrans,matossage
+2026-06-01 00:00:00,8.6,47,FRO,J2,Haute,1 Au vent,Config 0,All down,Avant au vent
+2026-06-01 00:30:00,8.1,51,FRO,J1,Haute,1 Au vent,Config 0,All down,Avant au vent
+2026-06-01 01:00:00,9.4,39,FRO,J2,Haute,1 Au vent,Config 0,All down,Avant au vent
+2026-06-01 01:30:00,10.7,40,FRO,J2,Haute,1 Au vent,Config 0,All down,Avant au vent
+2026-06-01 02:00:00,8.9,51,FRO,J1,Haute,1 Au vent,Config 0,All down,Avant au vent
+2026-06-01 02:30:00,9.2,51,FRO,J1,Haute,1 Au vent,Config 0,All down,Avant au vent
+2026-06-01 03:00:00,11.6,52,GNK,J1,Haute,1 Au vent,Config 1,All down,Avant au vent
+2026-06-01 03:30:00,11.0,53,FRO,J1,Haute,1 Au vent,Config 1,All down,Avant au vent
+2026-06-01 04:00:00,9.8,48,FRO,J2,Haute,1 Au vent,Config 0,All down,Avant au vent
+2026-06-01 04:30:00,11.3,54,GNK,J1,Haute,1 Au vent,Config 1,All down,Avant au vent
+2026-06-01 05:00:00,10.4,55,GNK,J1,Haute,1 Au vent,Config 0,All down,Avant au vent
+2026-06-01 05:30:00,10.6,50,FRO,J2,Haute,1 Au vent,Config 1,All down,Avant au vent
+2026-06-01 06:00:00,11.8,66,GNK,J1,Haute,1 Au vent,Config 0,One up,Avant au vent
+2026-06-01 06:30:00,9.5,59,FRO,J1,Haute,1 Au vent,Config 0,All down,Avant au vent
+2026-06-01 07:00:00,10.0,50,FRO,J2,Haute,1 Au vent,Config 0,All down,Avant au vent
+2026-06-01 07:30:00,11.7,61,GNK,J1,Haute,1 Au vent,Config 1,One up,Avant au vent
+2026-06-01 08:00:00,11.5,52,GNK,J1,Haute,1 Au vent,Config 1,All down,Avant au vent
+2026-06-01 08:30:00,13.3,64,FRO,J2,Haute,1 Au vent,Config 1,One up,Avant au vent
+2026-06-01 09:00:00,12.2,67,GNK,J1,Haute,1 Au vent,Config 1,All down,Avant au vent
+2026-06-01 09:30:00,11.8,56,GNK,J1,Haute,1 Au vent,Config 1,All down,Avant au vent
+2026-06-01 10:00:00,15.6,67,GNK,J2,Haute,1 Au vent,Config 1,All down,Avant au vent
+2026-06-01 10:30:00,13.9,65,FRO,J1,Haute,1 Au vent,Config 0,All down,Avant au vent
+2026-06-01 11:00:00,14.5,68,FRO,J2,Ris 1,1 Au vent,Config 1,One up,Avant au vent
+2026-06-01 11:30:00,13.0,76,GNK,J2,Haute,1 Au vent,Config 1,One up,Avant au vent
+2026-06-01 12:00:00,14.3,64,FRO,J2,Haute,1 Au vent,Config 1,One up,Avant au vent
+2026-06-01 12:30:00,15.4,61,GNK,J2,Ris 1,1 Au vent,Config 1,One up,Avant au vent
+2026-06-01 13:00:00,14.2,61,FRO,J1,Haute,1 Au vent,Config 1,One up,Avant au vent
+2026-06-01 13:30:00,16.3,63,GNK,J1,Haute,1 Au vent,Config 1,All down,Avant au vent
+2026-06-01 14:00:00,15.4,68,FRO,J2,Haute,1 Au vent,Config 1,One up,Avant au vent
+2026-06-01 14:30:00,16.1,71,GNK,J2,Haute,1 Au vent,Config 1,All down,Bench au vent
+2026-06-01 15:00:00,16.0,72,FRO,J1,Haute,1 Au vent,Config 1,One up,Avant au vent
+2026-06-01 15:30:00,19.3,76,GNK,J2,Ris 1,2 Au vent,Config 1,One up,Avant au vent
+2026-06-01 16:00:00,17.3,72,GNK,J2,Ris 1,1 Au vent,Config 1,All down,Bench au vent
+2026-06-01 16:30:00,16.4,81,GNK,J2,Ris 1,2 Au vent,Config 1,One up,Avant au vent
+2026-06-01 17:00:00,18.9,72,GNK,J2,Ris 1,1 Au vent,Config 2,One up,Avant au vent
+2026-06-01 17:30:00,16.7,90,GNK,J1,Haute,2 Au vent,Config 1,One up,Avant au vent
+2026-06-01 18:00:00,18.8,79,GNK,J2,Ris 1,2 Au vent,Config 1,One up,Bench au vent
+2026-06-01 18:30:00,16.4,71,FRO,J2,Haute,2 Au vent,Config 1,All down,Avant au vent
+2026-06-01 19:00:00,17.5,70,GNK,J2,Ris 1,1 Au vent,Config 1,One up,Avant au vent
+2026-06-01 19:30:00,19.6,80,GNK,J2,Ris 1,1 Au vent,Config 1,One up,Avant au vent
+2026-06-01 20:00:00,20.6,77,GNK,J2,Ris 1,2 Au vent,Config 1,All down,Bench au vent
+2026-06-01 20:30:00,20.2,83,GNK,J2,Ris 1,2 Au vent,Config 2,One up,Bench au vent
+2026-06-01 21:00:00,20.1,83,GNK,J2,Ris 1,2 Au vent,Config 2,One up,Bench au vent
+2026-06-01 21:30:00,20.2,80,GNK,J2,Ris 1,2 Au vent,Config 2,One up,Bench au vent
+2026-06-01 22:00:00,19.1,77,GNK,J2,Ris 1,1 Au vent,Config 1,One up,Avant au vent
+2026-06-01 22:30:00,20.3,73,GNK,J2,Ris 1,2 Au vent,Config 2,All down,Bench au vent
+2026-06-01 23:00:00,20.9,81,GNK,J2,Ris 1,2 Au vent,Config 2,One up,Bench au vent
+2026-06-01 23:30:00,23.0,89,GNK,J3,Ris 2,2 Au vent,Config 2,One up,Bench au vent
+2026-06-02 00:00:00,22.4,86,GNK,J2,Ris 2,2 Au vent,Config 2,One up,Bench au vent
+2026-06-02 00:30:00,19.6,78,GNK,J2,Ris 1,2 Au vent,Config 2,One up,Bench au vent
+2026-06-02 01:00:00,21.9,88,GNK,J2,Ris 2,2 Au vent,Config 1,One up,Bench au vent
+2026-06-02 01:30:00,20.8,90,GNK,J2,Ris 1,2 Au vent,Config 1,One up,Bench au vent
+2026-06-02 02:00:00,20.2,83,GNK,J2,Ris 1,2 Au vent,Config 2,One up,Bench au vent
+2026-06-02 02:30:00,21.5,90,GNK,J2,Haute,2 Au vent,Config 2,One up,Bench au vent
+2026-06-02 03:00:00,21.7,90,GNK,J2,Ris 1,2 Au vent,Config 2,One up,Bench au vent
+2026-06-02 03:30:00,21.4,84,GNK,J2,Ris 2,2 Au vent,Config 1,One up,Bench au vent
+2026-06-02 04:00:00,19.0,94,GNK,J2,Ris 1,1 Au vent,Config 1,One up,Bench au vent
+2026-06-02 04:30:00,19.4,96,GNK,J2,Haute,2 Au vent,Config 1,One up,Bench au vent
+2026-06-02 05:00:00,19.9,100,A2.5,J2,Ris 1,2 Sous le vent,Config 1,One up,Avant au vent
+2026-06-02 05:30:00,20.4,100,A2,J2,Haute,2 Au vent,Config 1,One up,Bench sous le vent
+2026-06-02 06:00:00,18.4,87,GNK,J2,Ris 1,2 Au vent,Config 2,One up,Avant au vent
+2026-06-02 06:30:00,18.5,90,GNK,J2,Haute,2 Au vent,Config 1,One up,Avant au vent
+2026-06-02 07:00:00,17.2,100,A2.5,J2,Haute,1 Au vent,Config 1,One up,Bench sous le vent
+2026-06-02 07:30:00,16.8,101,A2.5,J1,Haute,1 Sous le vent,Config 1,One up,Avant au vent
+2026-06-02 08:00:00,19.0,101,A2.5,J2,Haute,2 Au vent,Config 2,One up,Bench au vent
+2026-06-02 08:30:00,19.4,122,A2.5,J2,Ris 1,2 Sous le vent,Config 1,One up,Bench sous le vent
+2026-06-02 09:00:00,17.4,103,A2.5,J2,Haute,2 Au vent,Config 1,One up,Avant sous le vent
+2026-06-02 09:30:00,18.5,108,A2.5,J2,Haute,2 Sous le vent,Config 1,One up,Avant sous le vent
+2026-06-02 10:00:00,17.4,107,A2,J2,Haute,1 Sous le vent,Config 1,One up,Avant au vent
+2026-06-02 10:30:00,16.0,106,A2.5,J2,Haute,1 Au vent,Config 1,One up,Avant au vent
+2026-06-02 11:00:00,16.9,101,A2.5,J2,Haute,1 Sous le vent,Config 1,One up,Bench sous le vent
+2026-06-02 11:30:00,18.1,109,A2.5,J2,Ris 1,1 Au vent,Config 1,One up,Avant sous le vent
+2026-06-02 12:00:00,16.0,100,A2.5,J1,Haute,1 Au vent,Config 1,One up,Bench sous le vent
+2026-06-02 12:30:00,17.6,104,A2.5,J2,Haute,2 Au vent,Config 1,One up,Bench sous le vent
+2026-06-02 13:00:00,12.4,104,A2,J1,Haute,1 Au vent,Config 1,One up,Avant au vent
+2026-06-02 13:30:00,16.2,108,A2.5,J1,Haute,1 Sous le vent,Config 1,One up,Avant au vent
+2026-06-02 14:00:00,15.1,122,A2.5,J1,Haute,1 Sous le vent,Config 1,One up,Avant sous le vent
+2026-06-02 14:30:00,14.4,98,GNK,J2,Haute,1 Au vent,Config 1,One up,Avant au vent
+2026-06-02 15:00:00,14.6,114,A2,J2,Haute,1 Sous le vent,Config 1,One up,Avant sous le vent
+2026-06-02 15:30:00,11.9,101,A2,J1,Haute,1 Sous le vent,Config 1,One up,Avant sous le vent
+2026-06-02 16:00:00,13.7,109,A2,J2,Haute,1 Sous le vent,Config 0,One up,Avant au vent
+2026-06-02 16:30:00,14.2,119,A2.5,J1,Haute,1 Au vent,Config 1,One up,Avant au vent
+2026-06-02 17:00:00,15.3,114,A2.5,J1,Haute,1 Sous le vent,Config 1,One up,Avant sous le vent
+2026-06-02 17:30:00,12.6,108,A2,J1,Haute,1 Au vent,Config 1,One up,Avant sous le vent
+2026-06-02 18:00:00,12.0,111,A2,J1,Haute,1 Sous le vent,Config 0,One up,Avant au vent
+2026-06-02 18:30:00,12.1,120,A2.5,J1,Haute,1 Sous le vent,Config 1,One up,Avant sous le vent
+2026-06-02 19:00:00,13.6,112,A2.5,J2,Haute,1 Sous le vent,Config 0,One up,Avant au vent
+2026-06-02 19:30:00,12.6,119,A2,J1,Haute,1 Sous le vent,Config 1,One up,Avant sous le vent
+2026-06-02 20:00:00,11.4,119,A2.5,J1,Haute,1 Au vent,Config 0,One up,Avant sous le vent
+2026-06-02 20:30:00,12.4,115,A2,J1,Haute,1 Au vent,Config 1,One up,Avant au vent
+2026-06-02 21:00:00,11.6,133,A2.5,J1,Haute,1 Sous le vent,Config 0,One up,Avant sous le vent
+2026-06-02 21:30:00,12.4,125,A2.5,J1,Haute,1 Sous le vent,Config 1,One up,Avant sous le vent
+2026-06-02 22:00:00,10.2,110,A2.5,J1,Haute,1 Au vent,Config 1,One up,Avant au vent
+2026-06-02 22:30:00,10.4,124,A2,J1,Haute,1 Sous le vent,Config 0,One up,Avant sous le vent
+2026-06-02 23:00:00,10.0,119,A2,J1,Haute,1 Au vent,Config 0,One up,Avant au vent
+2026-06-02 23:30:00,8.5,129,A2,J1,Haute,1 Sous le vent,Config 0,One up,Avant sous le vent
+2026-06-03 00:00:00,10.4,120,A2,J1,Haute,1 Sous le vent,Config 1,One up,Avant sous le vent
+2026-06-03 00:30:00,10.9,125,A2.5,J1,Haute,1 Sous le vent,Config 1,One up,Avant sous le vent
+2026-06-03 01:00:00,11.2,130,A2,J1,Haute,1 Sous le vent,Config 1,One up,Avant sous le vent
+2026-06-03 01:30:00,11.5,133,A2,J1,Haute,1 Sous le vent,Config 0,One up,Avant sous le vent
+2026-06-03 02:00:00,10.6,121,A2,J1,Haute,1 Sous le vent,Config 0,One up,Avant sous le vent
+2026-06-03 02:30:00,12.4,127,A2,J1,Haute,1 Sous le vent,Config 1,One up,Avant sous le vent
+2026-06-03 03:00:00,13.1,127,A2.5,J1,Haute,1 Sous le vent,Config 1,One up,Avant sous le vent
+2026-06-03 03:30:00,13.1,127,A2,J2,Haute,1 Sous le vent,Config 0,One up,Avant sous le vent
+2026-06-03 04:00:00,14.5,142,A2,J2,Haute,1 Sous le vent,Config 1,One up,Avant sous le vent
+2026-06-03 04:30:00,15.7,135,A2.5,J1,Haute,1 Sous le vent,Config 1,One up,Avant sous le vent
+2026-06-03 05:00:00,18.1,126,A2,J2,Ris 1,1 Sous le vent,Config 1,One up,Avant sous le vent
+2026-06-03 05:30:00,16.6,140,A2.5,J1,Haute,1 Sous le vent,Config 1,One up,Bench sous le vent
+2026-06-03 06:00:00,17.3,148,A2.5,J2,Haute,2 Sous le vent,Config 1,One up,Avant sous le vent
+2026-06-03 06:30:00,17.5,142,A2.5,J2,Haute,2 Sous le vent,Config 1,One up,Bench sous le vent
+2026-06-03 07:00:00,15.9,128,A2,J1,Haute,1 Sous le vent,Config 1,One up,Avant sous le vent
+2026-06-03 07:30:00,18.7,135,A2.5,J2,Haute,1 Sous le vent,Config 2,One up,Bench sous le vent
+2026-06-03 08:00:00,19.4,146,A2.5,J2,Haute,2 Sous le vent,Config 1,One up,Bench sous le vent
+2026-06-03 08:30:00,22.9,135,A4,J2,Ris 1,2 Sous le vent,Config 2,One up,Bench sous le vent
+2026-06-03 09:00:00,20.3,143,A2.5,J2,Ris 1,2 Sous le vent,Config 2,One up,Bench sous le vent
+2026-06-03 09:30:00,21.4,145,A2.5,J2,Ris 1,2 Sous le vent,Config 1,One up,Bench sous le vent
+2026-06-03 10:00:00,21.6,136,A2.5,J2,Ris 1,2 Sous le vent,Config 1,One up,Bench sous le vent
+2026-06-03 10:30:00,20.8,142,A2.5,J2,Haute,2 Sous le vent,Config 2,One up,Bench sous le vent
+2026-06-03 11:00:00,24.2,124,A4,J2,Ris 1,2 Sous le vent,Config 2,One up,Bench sous le vent
+2026-06-03 11:30:00,24.3,138,A4,J3,Ris 1,2 Sous le vent,Config 2,One up,Bench sous le vent
+2026-06-03 12:00:00,24.9,143,A4,J3,Ris 1,2 Sous le vent,Config 2,One up,Bench sous le vent
+2026-06-03 12:30:00,23.5,138,A4,J2,Ris 1,2 Sous le vent,Config 2,One up,Bench sous le vent
+2026-06-03 13:00:00,26.9,156,A4,J2,Ris 1,2 Sous le vent,Config 2,One up,Bench sous le vent
+2026-06-03 13:30:00,24.1,139,A4,J2,Ris 1,2 Sous le vent,Config 2,One up,Bench sous le vent
+2026-06-03 14:00:00,27.0,146,A4,J3,Ris 2,3 Sous le vent,Config 2,One up,Bench sous le vent
+2026-06-03 14:30:00,29.5,150,A4,J3,Ris 2,2 Sous le vent,Config 3,One up,Bench sous le vent
+2026-06-03 15:00:00,26.3,159,A4,J2,Ris 1,3 Sous le vent,Config 2,One up,Bench sous le vent
+2026-06-03 15:30:00,27.4,142,A4,J3,Ris 1,2 Sous le vent,Config 2,One up,Bench sous le vent
+2026-06-03 16:00:00,28.8,159,A4,J3,Ris 2,3 Sous le vent,Config 3,One up,Bench sous le vent
+2026-06-03 16:30:00,28.6,153,A4,J3,Ris 2,3 Sous le vent,Config 3,One up,Bench sous le vent
+2026-06-03 17:00:00,28.0,147,A4,J3,Ris 1,2 Sous le vent,Config 2,One up,Bench sous le vent
+2026-06-03 17:30:00,30.5,157,A4,J3,Ris 2,3 Sous le vent,Config 2,One up,Bench sous le vent
+2026-06-03 18:00:00,29.7,156,A4,J3,Ris 2,3 Sous le vent,Config 3,One up,Bench sous le vent
+2026-06-03 18:30:00,32.2,152,A6,J3,Ris 3,3 Sous le vent,Config 3,One up,Bench sous le vent
+2026-06-03 19:00:00,31.1,157,A4,J3,Ris 2,3 Sous le vent,Config 3,One up,Bench sous le vent
+2026-06-03 19:30:00,34.6,155,A6,J3,Ris 2,3 Sous le vent,Config 3,One up,Bench sous le vent
+2026-06-03 20:00:00,32.4,159,A6,J3,Ris 2,3 Sous le vent,Config 3,One up,Bench sous le vent
+2026-06-03 20:30:00,33.5,163,A6,J3,Ris 3,3 Sous le vent,Config 3,One up,Bench sous le vent
+2026-06-03 21:00:00,35.5,170,A6,J3,Ris 2,3 Sous le vent,Config 3,One up,Bench sous le vent
+2026-06-03 21:30:00,33.6,153,A6,J3,Ris 3,3 Sous le vent,Config 3,One up,Bench sous le vent
+2026-06-03 22:00:00,35.9,174,A6,J3,Ris 2,3 Sous le vent,Config 3,One up,Bench sous le vent
+2026-06-03 22:30:00,37.8,151,A6,J3,Ris 3,3 Sous le vent,Config 3,One up,Bench sous le vent
+2026-06-03 23:00:00,34.9,162,A6,J3,Ris 3,3 Sous le vent,Config 3,One up,Bench sous le vent
+2026-06-03 23:30:00,37.6,168,A6,J3,Ris 3,3 Sous le vent,Config 3,One up,Bench sous le vent
+2026-06-04 00:00:00,32.5,59,GNK,J3,Ris 3,3 Au vent,Config 3,All down,Bench au vent
+2026-06-04 00:30:00,29.4,51,GNK,J3,Ris 2,2 Au vent,Config 3,All down,Bench au vent
+2026-06-04 01:00:00,30.3,44,GNK,J3,Ris 3,3 Au vent,Config 2,All down,Bench au vent
+2026-06-04 01:30:00,31.0,44,GNK,J3,Ris 2,3 Au vent,Config 2,All down,Bench au vent
+2026-06-04 02:00:00,29.3,42,GNK,J3,Ris 3,3 Au vent,Config 2,All down,Bench au vent
+2026-06-04 02:30:00,30.6,50,GNK,J3,Ris 3,3 Au vent,Config 2,All down,Bench au vent
+2026-06-04 03:00:00,30.7,51,GNK,J3,Ris 3,3 Au vent,Config 3,All down,Bench au vent
+2026-06-04 03:30:00,28.2,40,GNK,J3,Ris 3,3 Au vent,Config 2,All down,Bench au vent
+2026-06-04 04:00:00,32.5,53,GNK,J3,Ris 3,3 Au vent,Config 3,All down,Bench au vent
+2026-06-04 04:30:00,32.0,47,GNK,J3,Ris 3,3 Au vent,Config 3,All down,Bench au vent
+2026-06-04 05:00:00,30.3,59,GNK,J3,Ris 2,3 Au vent,Config 2,All down,Bench au vent
+2026-06-04 05:30:00,31.1,52,GNK,J3,Ris 3,3 Au vent,Config 3,All down,Bench au vent
+2026-06-04 06:00:00,32.3,62,GNK,J3,Ris 3,3 Au vent,Config 3,All down,Bench au vent
+2026-06-04 06:30:00,31.2,50,GNK,J3,Ris 3,3 Au vent,Config 2,All down,Bench au vent
+2026-06-04 07:00:00,31.4,51,GNK,J3,Ris 2,3 Au vent,Config 2,All down,Bench au vent
+2026-06-04 07:30:00,29.7,55,GNK,J3,Ris 2,2 Au vent,Config 3,All down,Bench au vent
+2026-06-04 08:00:00,32.8,61,GNK,J3,Ris 3,3 Au vent,Config 3,All down,Bench au vent
+2026-06-04 08:30:00,32.3,58,GNK,J3,Ris 3,3 Au vent,Config 3,All down,Bench au vent
+2026-06-04 09:00:00,32.7,48,GNK,J3,Ris 3,3 Au vent,Config 3,All down,Bench au vent
+2026-06-04 09:30:00,30.1,57,GNK,J3,Ris 3,3 Au vent,Config 3,All down,Bench au vent
+2026-06-04 10:00:00,35.0,57,GNK,J3,Ris 3,3 Au vent,Config 3,All down,Bench au vent
+2026-06-04 10:30:00,32.9,54,GNK,J3,Ris 3,3 Au vent,Config 3,All down,Bench au vent
+2026-06-04 11:00:00,32.2,54,GNK,J3,Ris 3,3 Au vent,Config 3,All down,Bench au vent
+2026-06-04 11:30:00,35.9,69,GNK,J3,Ris 3,3 Au vent,Config 3,One up,Bench au vent
+2026-06-04 12:00:00,32.9,56,GNK,J3,Ris 3,3 Au vent,Config 3,All down,Bench au vent
+2026-06-04 12:30:00,30.9,54,GNK,J3,Ris 3,3 Au vent,Config 2,All down,Bench au vent
+2026-06-04 13:00:00,32.6,64,GNK,J3,Ris 3,3 Au vent,Config 3,One up,Bench au vent
+2026-06-04 13:30:00,29.9,61,GNK,J3,Ris 3,3 Au vent,Config 2,One up,Bench au vent
+2026-06-04 14:00:00,35.1,61,GNK,J3,Ris 3,3 Au vent,Config 3,All down,Bench au vent
+2026-06-04 14:30:00,33.0,66,GNK,J3,Ris 3,3 Au vent,Config 3,One up,Bench au vent
+2026-06-04 15:00:00,32.6,65,GNK,J3,Ris 3,3 Au vent,Config 3,All down,Bench au vent
+2026-06-04 15:30:00,35.5,65,GNK,J3,Ris 3,3 Au vent,Config 3,All down,Bench au vent
+2026-06-04 16:00:00,31.5,69,GNK,J3,Ris 2,3 Au vent,Config 2,One up,Bench au vent
+2026-06-04 16:30:00,34.9,66,GNK,J3,Ris 3,3 Au vent,Config 3,One up,Bench au vent
+2026-06-04 17:00:00,31.2,61,GNK,J3,Ris 3,3 Au vent,Config 2,One up,Bench au vent
+2026-06-04 17:30:00,33.4,63,GNK,J3,Ris 3,3 Au vent,Config 3,All down,Bench au vent
+2026-06-04 18:00:00,32.7,62,GNK,J3,Ris 3,3 Au vent,Config 3,All down,Bench au vent
+2026-06-04 18:30:00,36.8,67,GNK,J3,Ris 3,3 Au vent,Config 3,All down,Bench au vent
+2026-06-04 19:00:00,37.4,60,GNK,J3,Ris 3,3 Au vent,Config 3,All down,Bench au vent
+2026-06-04 19:30:00,34.4,56,GNK,J3,Ris 3,3 Au vent,Config 3,All down,Bench au vent
+2026-06-04 20:00:00,36.3,68,GNK,J3,Ris 3,3 Au vent,Config 3,One up,Bench au vent
+2026-06-04 20:30:00,34.9,60,GNK,J3,Ris 3,3 Au vent,Config 3,One up,Bench au vent
+2026-06-04 21:00:00,36.1,57,GNK,J3,Ris 3,3 Au vent,Config 3,All down,Bench au vent
+2026-06-04 21:30:00,34.2,72,GNK,J3,Ris 3,3 Au vent,Config 3,All down,Bench au vent
+2026-06-04 22:00:00,32.9,66,GNK,J3,Ris 3,3 Au vent,Config 3,One up,Bench au vent
+2026-06-04 22:30:00,32.9,74,GNK,J3,Ris 3,3 Au vent,Config 3,All down,Bench au vent
+2026-06-04 23:00:00,36.3,68,GNK,J3,Ris 3,3 Au vent,Config 3,One up,Bench au vent
+2026-06-04 23:30:00,39.2,65,GNK,J3,Ris 3,3 Au vent,Config 3,All down,Bench au vent
+2026-06-05 00:00:00,36.4,65,GNK,J3,Ris 3,3 Au vent,Config 3,All down,Bench au vent
+2026-06-05 00:30:00,35.3,70,GNK,J3,Ris 3,3 Au vent,Config 3,One up,Bench au vent
+2026-06-05 01:00:00,39.1,72,GNK,J3,Ris 3,3 Au vent,Config 3,All down,Bench au vent
+2026-06-05 01:30:00,36.7,69,GNK,J3,Ris 3,3 Au vent,Config 3,All down,Bench au vent
+2026-06-05 02:00:00,36.7,73,GNK,J3,Ris 3,3 Au vent,Config 3,All down,Bench au vent
+2026-06-05 02:30:00,37.0,66,GNK,J3,Ris 3,3 Au vent,Config 3,All down,Bench au vent
+2026-06-05 03:00:00,36.6,76,A4,J3,Ris 3,3 Au vent,Config 3,All down,Bench au vent
+2026-06-05 03:30:00,36.4,66,GNK,J3,Ris 3,3 Au vent,Config 3,All down,Bench au vent
+2026-06-05 04:00:00,34.8,76,A4,J3,Ris 3,3 Au vent,Config 3,All down,Bench au vent
+2026-06-05 04:30:00,37.9,82,A4,J3,Ris 3,3 Au vent,Config 3,One up,Bench au vent
+2026-06-05 05:00:00,37.1,85,A4,J3,Ris 3,3 Au vent,Config 3,One up,Bench au vent
+2026-06-05 05:30:00,39.2,89,A4,J3,Ris 3,3 Au vent,Config 3,One up,Bench au vent
+2026-06-05 06:00:00,36.9,70,GNK,J3,Ris 3,3 Au vent,Config 3,One up,Bench au vent
+2026-06-05 06:30:00,34.8,85,A4,J3,Ris 3,3 Au vent,Config 3,One up,Bench au vent
+2026-06-05 07:00:00,37.6,88,A4,J3,Ris 3,3 Au vent,Config 3,One up,Bench au vent
+2026-06-05 07:30:00,40.4,87,A4,J3,Ris 3,3 Au vent,Config 3,One up,Bench au vent
+2026-06-05 08:00:00,37.4,76,A4,J3,Ris 3,3 Au vent,Config 3,All down,Bench au vent
+2026-06-05 08:30:00,36.8,85,A4,J3,Ris 3,3 Au vent,Config 3,One up,Bench au vent
+2026-06-05 09:00:00,36.5,94,A4,J3,Ris 3,3 Au vent,Config 3,One up,Bench au vent
+2026-06-05 09:30:00,36.8,74,GNK,J3,Ris 3,3 Au vent,Config 3,All down,Bench au vent
+2026-06-05 10:00:00,38.0,87,A4,J3,Ris 3,3 Au vent,Config 3,One up,Bench au vent
+2026-06-05 10:30:00,36.9,91,A4,J3,Ris 3,3 Au vent,Config 3,One up,Bench au vent
+2026-06-05 11:00:00,41.0,81,A4,J3,Ris 3,3 Au vent,Config 3,One up,Bench au vent
+2026-06-05 11:30:00,38.5,89,A4,J3,Ris 3,3 Au vent,Config 3,One up,Bench au vent
+2026-06-05 12:00:00,39.2,80,A4,J3,Ris 3,3 Au vent,Config 3,One up,Bench au vent
+2026-06-05 12:30:00,41.3,82,A4,J3,Ris 3,3 Au vent,Config 3,One up,Bench au vent
+2026-06-05 13:00:00,41.5,82,A4,J3,Ris 3,3 Au vent,Config 3,One up,Bench au vent
+2026-06-05 13:30:00,39.1,89,A4,J3,Ris 3,3 Au vent,Config 3,One up,Bench au vent
+2026-06-05 14:00:00,40.0,88,A4,J3,Ris 3,3 Au vent,Config 3,One up,Bench au vent
+2026-06-05 14:30:00,40.7,95,A4,J3,Ris 3,3 Au vent,Config 3,One up,Bench au vent
+2026-06-05 15:00:00,39.5,84,A4,J3,Ris 3,3 Au vent,Config 3,One up,Bench au vent
+2026-06-05 15:30:00,37.2,89,A4,J3,Ris 3,3 Au vent,Config 3,One up,Bench au vent
+2026-06-05 16:00:00,41.0,97,A4,J3,Ris 3,3 Au vent,Config 3,One up,Bench au vent
+2026-06-05 16:30:00,41.5,95,A4,J3,Ris 3,3 Au vent,Config 3,One up,Bench au vent
+2026-06-05 17:00:00,40.9,84,A4,J3,Ris 3,3 Au vent,Config 3,One up,Bench au vent
+2026-06-05 17:30:00,39.0,97,A4,J3,Ris 3,3 Au vent,Config 3,One up,Bench au vent
+2026-06-05 18:00:00,40.2,90,A4,J3,Ris 3,3 Au vent,Config 3,One up,Bench au vent
+2026-06-05 18:30:00,39.7,96,A4,J3,Ris 3,3 Au vent,Config 3,One up,Bench au vent
+2026-06-05 19:00:00,40.3,96,A4,J3,Ris 3,3 Au vent,Config 3,One up,Bench au vent
+2026-06-05 19:30:00,42.8,102,A6,J3,Ris 3,3 Sous le vent,Config 3,One up,Bench au vent
+2026-06-05 20:00:00,43.3,96,A4,J3,Ris 3,3 Au vent,Config 3,One up,Bench au vent
+2026-06-05 20:30:00,42.1,85,A4,J3,Ris 3,3 Au vent,Config 3,One up,Bench au vent
+2026-06-05 21:00:00,42.1,88,A4,J3,Ris 3,3 Au vent,Config 3,One up,Bench au vent
+2026-06-05 21:30:00,42.4,102,A6,J3,Ris 3,3 Au vent,Config 3,One up,Bench sous le vent
+2026-06-05 22:00:00,41.5,96,A4,J3,Ris 3,3 Au vent,Config 3,One up,Bench au vent
+2026-06-05 22:30:00,41.5,105,A6,J3,Ris 3,3 Sous le vent,Config 3,One up,Bench sous le vent
+2026-06-05 23:00:00,40.7,100,A6,J3,Ris 3,3 Sous le vent,Config 3,One up,Bench sous le vent
+2026-06-05 23:30:00,41.8,95,A4,J3,Ris 3,3 Au vent,Config 3,One up,Bench au vent

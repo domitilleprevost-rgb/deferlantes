@@ -1,0 +1,83 @@
+<!doctype html>
+<html lang="fr">
+<head>
+<meta charset="utf-8">
+<title>Crossover — Voile d'avant</title>
+<style>
+  :root{
+    --fro:#cdeac0; --gnk:#7cc47f; --a2:#bcd9f2; --a25:#6fa8dc;
+    --a4:#f6b26b; --a6:#e06666; --grid:#3a3a3a; --ink:#1d1d1f;
+  }
+  body{font-family:-apple-system,Segoe UI,Roboto,Helvetica,Arial,sans-serif;
+       margin:32px;color:var(--ink);background:#fff;}
+  h1{font-size:20px;margin:0 0 4px;}
+  p.sub{margin:0 0 20px;color:#666;font-size:13px;}
+  table{border-collapse:collapse;}
+  caption{caption-side:top;text-align:left;}
+  th,td{border:1px solid var(--grid);text-align:center;}
+  td.cell{width:72px;height:46px;font-weight:600;font-size:14px;}
+  th.windhead{background:#1d1d1f;color:#fff;padding:8px 6px;font-size:13px;}
+  th.corner{background:#1d1d1f;color:#fff;font-size:12px;padding:6px;}
+  th.anglehead{background:#2f2f2f;color:#fff;padding:6px 12px;font-size:13px;white-space:nowrap;}
+  .axis-top{font-size:12px;letter-spacing:.04em;color:#444;text-transform:uppercase;margin-bottom:6px;}
+  .fro{background:var(--fro);} .gnk{background:var(--gnk);}
+  .a2{background:var(--a2);} .a25{background:var(--a25);}
+  .a4{background:var(--a4);} .a6{background:var(--a6);color:#fff;}
+  .legend{margin-top:20px;display:flex;flex-wrap:wrap;gap:14px;font-size:13px;align-items:center;}
+  .legend span{display:inline-flex;align-items:center;gap:6px;}
+  .sw{width:16px;height:16px;border:1px solid var(--grid);display:inline-block;border-radius:3px;}
+</style>
+</head>
+<body>
+  <h1>Crossover — Voile d'avant</h1>
+  <p class="sub">Force du vent (nœuds) en haut · Angle du vent / TWA (°) à droite</p>
+
+  <div class="axis-top">⟶ Vent (kt)</div>
+  <table>
+    <tr>
+      <th class="corner">angle&nbsp;\&nbsp;vent</th>
+      <th class="windhead">&lt;10</th>
+      <th class="windhead">10–15</th>
+      <th class="windhead">15–22</th>
+      <th class="windhead">22–32</th>
+      <th class="windhead">≥32</th>
+      <th class="corner">TWA</th>
+    </tr>
+    <tr>
+      <th class="anglehead">Près</th>
+      <td class="cell fro">FRO</td><td class="cell fro">FRO</td><td class="cell fro">FRO</td><td class="cell gnk">GNK</td><td class="cell gnk">GNK</td>
+      <th class="anglehead">0–55°</th>
+    </tr>
+    <tr>
+      <th class="anglehead">Petit largue</th>
+      <td class="cell fro">FRO</td><td class="cell fro">FRO</td><td class="cell gnk">GNK</td><td class="cell gnk">GNK</td><td class="cell gnk">GNK</td>
+      <th class="anglehead">55–75°</th>
+    </tr>
+    <tr>
+      <th class="anglehead">Travers / largue</th>
+      <td class="cell gnk">GNK</td><td class="cell gnk">GNK</td><td class="cell gnk">GNK</td><td class="cell gnk">GNK</td><td class="cell a4">A4</td>
+      <th class="anglehead">75–100°</th>
+    </tr>
+    <tr>
+      <th class="anglehead">Grand largue</th>
+      <td class="cell a2">A2</td><td class="cell a2">A2</td><td class="cell a25">A2.5</td><td class="cell a4">A4</td><td class="cell a6">A6</td>
+      <th class="anglehead">100–130°</th>
+    </tr>
+    <tr>
+      <th class="anglehead">Portant / PVA</th>
+      <td class="cell a2">A2</td><td class="cell a2">A2</td><td class="cell a25">A2.5</td><td class="cell a4">A4</td><td class="cell a6">A6</td>
+      <th class="anglehead">130–180°</th>
+    </tr>
+  </table>
+
+  <div class="legend">
+    <strong>Légende :</strong>
+    <span><i class="sw fro"></i>FRO — reaching petit temps</span>
+    <span><i class="sw gnk"></i>GNK — gennaker largue</span>
+    <span><i class="sw a2"></i>A2 — spi portant léger</span>
+    <span><i class="sw a25"></i>A2.5 — spi portant médium</span>
+    <span><i class="sw a4"></i>A4 — spi portant lourd</span>
+    <span><i class="sw a6"></i>A6 — spi gros temps</span>
+  </div>
+</body>
+</html>
